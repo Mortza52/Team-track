@@ -1,0 +1,13 @@
+{
+  "name": "TEAM TRACK | مسار الفريق",
+  "short_name": "TEAM TRACK",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d12",
+  "theme_color": "#080d12",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "./logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
